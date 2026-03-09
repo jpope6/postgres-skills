@@ -30,11 +30,3 @@ Replace `YOUR_USERNAME` with your GitHub username.
 ```bash
 npx skills add ./postgres-skills --skill postgresql-schema-management
 ```
-
-## Publish to skills.sh
-
-1. Create a new GitHub repository
-2. Push this folder to the repo
-3. skills.sh indexes public GitHub repos automatically
-
-Your skill will appear at `https://skills.sh/YOUR_USERNAME/postgres-skills/postgresql-schema-management`
